@@ -1,0 +1,20 @@
+Ativo Base: PETR4.SA
+Preço Inicial: 32.060001373291016
+Media Final (Precision): 31.6172481011937051
+
+=== RELATÓRIO ESTATÍSTICO AVANÇADO ===
+Média: 31.617248
+Desvio Padrão: 8.423851
+Assimetria (Skewness): 0.229352
+Curtose (Kurtosis): -0.147597
+
+-- Métricas de Risco --
+VaR (95%): 18.288403
+ES (95%): 15.650055
+VaR (99%): 13.860844
+ES (99%): 12.312611
+
+-- Teste de Normalidade (Jarque-Bera) --
+Estatística: 19.349510
+P-valor: 6.285028e-05 (Não Normal)
+======================================
